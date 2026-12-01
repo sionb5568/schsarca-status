@@ -251,6 +251,8 @@ const QUICK = [
   { label: 'problems 3건', m: 'GET', p: '/rest/v1/problems?select=id,no,diff&limit=3' },
   { label: 'notices 3건', m: 'GET', p: '/rest/v1/notices?select=id,title,created_at&order=created_at.desc&limit=3' },
   { label: 'questions 5건', m: 'GET', p: '/rest/v1/questions?select=id,title,created_at&order=created_at.desc&limit=5' },
+  { label: 'profiles 목록', m: 'GET', p: '/rest/v1/profiles?select=id,display_name,role,created_at&order=created_at.desc&limit=10' },
+  { label: 'profiles 개수', m: 'HEAD', p: '/rest/v1/profiles?select=id' },
   { label: 'units 목록', m: 'GET', p: '/rest/v1/units?select=id,title,sort&order=sort' },
   { label: 'comps 공개', m: 'GET', p: '/rest/v1/comps?select=id,title,published&order=starts_at.desc&limit=5' },
   { label: 'questions 개수', m: 'HEAD', p: '/rest/v1/questions?select=id' },
